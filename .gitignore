@@ -1,0 +1,36 @@
+# Data files
+data/*
+!data/.gitkeep
+
+# Outputs
+outputs/*
+!outputs/.gitkeep
+
+# Trained models
+models/*
+!models/.gitkeep
+
+# Virtual environments
+venv/
+worldcup_env/
+.env/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Jupyter
+.ipynb_checkpoints/
+
+# CSV / datasets
+*.csv
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Secrets
+.env
+*.env
